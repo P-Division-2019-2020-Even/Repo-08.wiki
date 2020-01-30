@@ -27,20 +27,3 @@
    Design a semi-automatic carrom robot to compete in the competition which should be controlled by the player.Machine should not exceed a size of _________ mts. It should be user friendly and should accept user commands.It should be portable.The budget of the manufacturing process should not exceed ________ rupees.The bot should be able to sense the striker and hit the coin.After hitting the coin it should give an alert and regain its original position.The bot should play for 2-3 hours continuously. 
 
 ***
-# Gathering partinent information
-The type of carrom bots:
-1.Semi-automatic carrom bot.
-2.Automatic carrom bot.
--> Laser guided carrom bot.
--> Sensor guided carrom bot.
-
-***
-the videos which we saw to understand the working of carrom robots are:
-
-https://www.youtube.com/watch?v=zO7UWYddKAI
-
-https://www.youtube.com/watch?v=uHD-O9Fsa4Q
-
-https://www.youtube.com/watch?v=18IkxVzs_Zk
-
-https://youtu.be/rLeYTaSe_hE
