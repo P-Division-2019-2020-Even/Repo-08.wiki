@@ -24,36 +24,21 @@
 
 ***
 ## Problem definition : 
-   Design a semi-automatic carrom robot to compete in the competition which should be controlled by the player.Machine should not exceed a size of _________ mts. It should be user friendly and should accept user commands.It should be portable.The budget of the manufacturing process should not exceed ________ rupees.The bot should be able to sense the striker and hit the coin.After hitting the coin it should give an alert and regain its original position.The bot should play for 2-3 hours continuously. 
+   Design a semi-automatic carrom robot to compete in the competition which should be controlled by the player.Machine should not exceed a size of 70x60 cms. It should be user friendly and should accept user commands.It should be portable.The budget of the manufacturing process should not exceed 4000 rupees.The bot should be able to sense the striker and hit the coin.After hitting the coin it should give an alert and regain its original position.The bot should play for 2-3 hours continuously. 
 
 ***
 # 2. Conceptual design : 
+## Establishing Functions : 
 
-    
-    
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  
-***
+|Sl.no|Functions|
+|-|-|
+|1.|The bot should be portable.|
+|2.|The bot should have a moving arm.|
+|3.|The bot should sense the striker.|
+|4.|The bot should hit the striker.|
+|5.|The bot should alert the user after the coin is hit.|
+|6.|The bot should regain its original position back after hitting.|
 
 ***
+## Function Tree : 
+ 
