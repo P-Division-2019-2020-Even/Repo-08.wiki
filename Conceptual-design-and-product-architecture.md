@@ -21,3 +21,14 @@
 
 ## Functional Clustering : 
 
+![Screenshot (41)](https://user-images.githubusercontent.com/59957940/73554882-8bc31580-4472-11ea-9b58-7bb9f85cee88.png)
+
+***
+## Sub Systems Identified : 
+  1. Movement Unit
+
+  2. Sensing Unit
+
+  3. Alerting Unit
+
+  4. Casing Unit
