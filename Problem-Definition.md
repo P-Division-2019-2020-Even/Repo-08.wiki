@@ -1,5 +1,6 @@
-#  NEED STATEMENT: "There is a robotic carrom competition organised in the KLETECH University.The competition will be between two robots controlled by players."
-# Problem definition : 
+#  NEED STATEMENT : There is a robotic carrom competition organised in the KLETECH University
+
+Problem definition : 
 ### Questions and Answers : 
 |Questions asked|Answers received|Objective/Function/Constraints|
 |-|-|-|
