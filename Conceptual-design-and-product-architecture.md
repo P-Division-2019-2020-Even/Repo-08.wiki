@@ -38,4 +38,4 @@
 ## Morphological chart : 
  
 
-![morph ch](![IMG-20200205-WA0004](https://user-images.githubusercontent.com/59957940/73830703-1d43d600-482b-11ea-9c73-0e0a7d09388a.jpg))
+[morph ch](![IMG-20200205-WA0004](https://user-images.githubusercontent.com/59957940/73830703-1d43d600-482b-11ea-9c73-0e0a7d09388a.jpg)
