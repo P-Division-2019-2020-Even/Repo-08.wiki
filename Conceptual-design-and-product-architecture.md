@@ -43,9 +43,10 @@
      
 |Sl no|Objectives|Weightages|
 |-|-|-|
-|1.|||
-|2.|||
-|3.|||
+|1.|Semi-automatic bot|8|
+|2.|Portability|9|
+|3.|User friendly|8|
+|4.|Accept user commands|9|
 
 ## PUGH chart : 
 
