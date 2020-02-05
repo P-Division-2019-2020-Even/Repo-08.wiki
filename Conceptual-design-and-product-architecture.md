@@ -39,3 +39,27 @@
  
 
 [morph ch](![IMG-20200205-WA0004](https://user-images.githubusercontent.com/59957940/73830703-1d43d600-482b-11ea-9c73-0e0a7d09388a.jpg)
+
+
+***
+## Concept Selection : 
+## Weightage to objectives : 
+     |Sl no|Objectives|Weightages|
+     |-|-|-|
+     ||||
+     ||||
+     ||||
+
+## Pugh chart : 
+
+|**Objectives**|**Concept 1**|**Concept 2**|**Concept 3**|**Concept 4**|
+|-|-|-|-|-|
+||||||
+
+## Justification : 
+|**Concepts**|**Objectives**|**Score given**|**Justification**|
+|-|-|-|-|
+|**Concept 1**|||
+|**Concept 2**|||
+|**Concept 3**|||
+|**Concept 4**|||
