@@ -46,10 +46,10 @@
 ## Weightage to objectives : 
      
 |Sl no|Objectives|Weightages|
-     |-|-|-|
-     ||||
-     ||||
-     ||||
+|-|-|-|
+||||
+||||
+||||
 
 ## Pugh chart : 
 
