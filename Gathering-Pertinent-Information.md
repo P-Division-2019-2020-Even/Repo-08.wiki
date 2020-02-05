@@ -44,7 +44,7 @@ https://youtu.be/zO7UWYddKAI
 ***
 
 ## Existing solution : 
-The existing carrom robots work on IR Sensors,Lasers,Gear motors,Track belts,Web cam,Batteries,power supply.The sensors are used to know the path or know the positions of the holes,coins on carrom board. Lasers have high frequencies which will directly point towards IR Sensors which helps in accurate measurement of the goal. Gear motors,track belts are used to move to and fro. Web cam helps to take snaps of coins and judge it is of intented nature or not and direct bot to hit the coin or ignore it.Batteries provide power to lasers.
+The existing carrom robots work on IR Sensors,Lasers,Gear motors,Track belts,Web cam,Batteries,power supply.The sensors are used to know the path or know the positions of the holes,coins on carrom board. Lasers have high frequencies which will directly point towards IR Sensors which helps in accurate measurement of the goal. Gear motors,track belts are used to move to and fro. Web cam helps to take snaps of coins and judge it is of intented nature or not and direct bot to hit the coin or ignore it. Batteries provide power to lasers.
 
 (reference : https://youtu.be/18IkxVzs_Zk )
 
