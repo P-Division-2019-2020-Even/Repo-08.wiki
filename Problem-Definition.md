@@ -22,6 +22,10 @@ Problem definition :
 |Bot should be portable.|Bot should work for 2-3 hours.|The bot should hit all the coins present on the board.|
 |Bot should be user friendly.|The budget for manufacturing the bot.|Alerting after hitting.|
 |Bot should accept user commands.||After hitting regaining its position.|
+|||
+|||
+|||
+|||
 
 ***
 ## Problem definition : 
