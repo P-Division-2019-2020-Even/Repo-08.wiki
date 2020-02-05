@@ -15,13 +15,13 @@
 
 ## Function Tree : 
 
-![Screenshot (40)](https://user-images.githubusercontent.com/59957940/73554668-2cfd9c00-4472-11ea-8923-6c15e472e7f5.png))
+![Screenshot (40)](https://user-images.githubusercontent.com/59957940/73554668-2cfd9c00-4472-11ea-8923-6c15e472e7f5.png)
 
 ***
 
 ## Functional Clustering : 
 
-![Screenshot (41)](https://user-images.githubusercontent.com/59957940/73554882-8bc31580-4472-11ea-9b58-7bb9f85cee88.png
+![Screenshot (41)](https://user-images.githubusercontent.com/59957940/73554882-8bc31580-4472-11ea-9b58-7bb9f85cee88.png)
 
 ***
 ## Sub Systems Identified : 
