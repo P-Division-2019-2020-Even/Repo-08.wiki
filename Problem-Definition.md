@@ -8,24 +8,23 @@ Problem definition :
 |2. The machine should be fixed or portable?|The machine should be portable.|Objective|
 |3. What should be the size of the machine?|The machine should be of size 60-70 cms.|Constraint|
 |4. For how many hours the machine should play?|The machine should play continuously for 2-3 hours.|Constraint|
-|5. What should the machine exactly do?|The machine should be able to sense the striker and hit the coin.|Function|
+|5. What should the machine exactly do?|The machine should hit the coin with a impactful force.|Function|
 |6. Should the machine sense specific coin to hit?|The machine should be able to hit all the coins available.|Function|
 |7. What should be the budget for the machine?|The manufacturing cost should not exceed 4000 rupees.|Constraint|
 |8. Should the bot be user friendly?|Yes,the bot should be user friendly.|Objective|
-|9. What are the other features you are expecting in the bot?|a. It should give an alert after hitting the coin.                                                     b.After hitting the coin the bot should retain its original position.|Function|
+|9. What are the other features you are expecting in the bot?|a. It should give an alert after hitting the coin.                                                     b.After hitting the coin the bot should retain its original position.c.The robot should accept the user commands.|Function|
 
 ***
 ## Clients objectives and functions : 
 |Objectives|Constraints|Functions|
 |-|-|-|
-|Semi-automatic bot.|Size of the bot.|The bot should sense the striker.|
-|Bot should be portable.|Bot should work for 2-3 hours.|The bot should hit all the coins present on the board.|
-|Bot should be user friendly.|The budget for manufacturing the bot.|Alerting after hitting.|
-|Bot should accept user commands.||After hitting regaining its position.|
-|||
-|||
-|||
-|||
+|Semi-automatic bot.|Size of the bot should not exceed size of 60-70 cms.|The bot should be able to hold the striker.|
+|Bot should be portable.|Bot should work for 2-3 hours.|The bot should hit all the coins present with a impactful force.|
+|Bot should be user friendly.|The budget for manufacturing the bot should not exceed 4000 rupees.|Alerting after hitting.|
+|Bot should accept user commands.||After hitting the coin the bot should regain its original position.|
+|||The arm of the bot should move to and fro.|
+|||The bot should be able to give an alert after hitting.|
+|||The bot should rotate to a specific angle for hitting.|
 
 ***
 ## Problem definition : 
