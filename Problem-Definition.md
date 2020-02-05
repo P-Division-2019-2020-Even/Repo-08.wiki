@@ -18,7 +18,7 @@ Problem definition :
 ## Clients objectives and functions : 
 |Objectives|Constraints|Functions|
 |-|-|-|
-|Semi-automatic bot.|Size of the bot should not exceed size of 60-70 cms.|The bot should be able to hold the striker.|
+|The should be semi-automatic bot.|Size of the bot should not exceed size of 60-70 cms.|The bot should be able to hold the striker.|
 |Bot should be portable.|Bot should work for 2-3 hours.|The bot should hit all the coins present with a impactful force.|
 |Bot should be user friendly.|The budget for manufacturing the bot should not exceed 4000 rupees.|The bot should give an alert after hitting the coin.|
 |Bot should accept user commands.||After hitting the coin the bot should regain its original position.|
