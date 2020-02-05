@@ -44,7 +44,8 @@
 ***
 ## Concept Selection : 
 ## Weightage to objectives : 
-     |Sl no|Objectives|Weightages|
+     
+|Sl no|Objectives|Weightages|
      |-|-|-|
      ||||
      ||||
