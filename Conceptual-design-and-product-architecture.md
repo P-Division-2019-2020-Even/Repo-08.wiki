@@ -47,6 +47,8 @@
 ## **CONCEPT 2**
 
 
+![concept 2](![20200206_124410](https://user-images.githubusercontent.com/59957940/73916127-ce597780-48e2-11ea-9a9f-dec42f2452fc.jpg))
+
 ## Weightage to objectives : 
      
 |Sl no|Objectives|Weightages|
