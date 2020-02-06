@@ -39,6 +39,14 @@
 
 ***
 ## Concept Selection : 
+
+## **CONCEPT 1**
+
+![concept 1](![20200206_124351 (1)](https://user-images.githubusercontent.com/59957940/73915899-4bd0b800-48e2-11ea-9b62-9e693c467a54.jpg))
+
+## **CONCEPT 2**
+
+
 ## Weightage to objectives : 
      
 |Sl no|Objectives|Weightages|
