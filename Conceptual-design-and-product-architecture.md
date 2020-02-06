@@ -19,7 +19,7 @@
 ## Functional Clustering : 
 
 
-
+![Cluster](https://user-images.githubusercontent.com/59957940/73901878-0ef0cb00-48ba-11ea-8cb5-8c78618e0162.PNG)
 ***
 ## Sub Systems Identified : 
   1. Gripping unit
