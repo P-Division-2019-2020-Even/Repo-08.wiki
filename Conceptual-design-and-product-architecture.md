@@ -33,13 +33,14 @@
 
 ## Morphological chart :
 
- 
+![IMG-20200206-WA0001](https://user-images.githubusercontent.com/59957940/73921123-cbfc1b00-48ec-11ea-8b5e-f0e9b47c4ba7.jpg)
+
 ***
 ## Concept Selection : 
 
 ## **CONCEPT 1**
 
-![concept 1](![20200206_124351 (1)](https://user-images.githubusercontent.com/59957940/73915899-4bd0b800-48e2-11ea-9b62-9e693c467a54.jpg))
+![20200206_124351 (1)](https://user-images.githubusercontent.com/59957940/73915899-4bd0b800-48e2-11ea-9b62-9e693c467a54.jpg)
 
 ## **CONCEPT 2**
 
