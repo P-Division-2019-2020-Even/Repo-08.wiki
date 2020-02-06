@@ -67,12 +67,30 @@
 
 |**Objectives**|**Concept 1**|**Concept 2**|**Concept 3**|**Concept 4**|
 |-|-|-|-|-|
-|1.|||||
+|1.Semi-automatic bot|Datum|0|0|0|
+|2.Portability|Datum|+|++|+|
+|3.User friendly|Datum|+|++|+|
+|4.Accept user commands|Datum|+|+|+|
+|+ Score|-|34|44|26|
+|- Score|-|0|0|0|
+|Total|-|34|44|26|
 
 ## Justification : 
 |**Concepts**|**Objectives**|**Score given**|**Justification**|
 |-|-|-|-|
-|**Concept 1**|||
-|**Concept 2**|||
-|**Concept 3**|||
-|**Concept 4**|||
+|**Concept 1**|Semi-automatic bot|Datum|It is a semi-automatic bot.|
+||Portability|Datum|It is not very much portable because the movement is only linear.|
+||User friendly|Datum|It is user friendly.|
+||Accept user commands|Datum|It accepts user commands.|
+|**Concept 2**|Semi-automatic bot|0|It is a semi-automatic bot.|
+||Portability|+|Only linear movement is possible.|
+||User friendly|+|It is user friendly.|
+||Accept user commands|+|User can give commands easily.|
+|**Concept 3**|Semi-automatic bot|0|It is a semi-automatic bot.|
+||Portability|++|Movement in this bot can be seen in all directions because of wheels present.|
+||User friendly|+|It is user friendly.|
+||Accept user commands|++|It can be easily controlled with any of the controlling devices.|
+|**Concept 4**|Semi-automatic bot|0|It is a semi-automatic bot.|
+||Portability|+|The bot can only move in one direction.|
+||User friendly|+|The bot can be used by any age group.|
+||Accept user commands|+|It will run on the commands given by the user through any input source.|
