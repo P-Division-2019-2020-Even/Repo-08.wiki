@@ -52,7 +52,7 @@
 
 ## **CONCEPT 4**
 
-
+![IMG-20200206-WA0002](https://user-images.githubusercontent.com/59957940/73921765-fc908480-48ed-11ea-8343-4105de2a2272.jpg)
 
 ## Weightage to objectives : 
      
