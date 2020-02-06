@@ -44,6 +44,10 @@
 
 ## **CONCEPT 2**
 
+![IMG-20200206-WA0004](https://user-images.githubusercontent.com/59957940/73921412-4af15380-48ed-11ea-9270-4bce8d6a14da.jpg)
+
+## **CONCEPT 3**
+
 
 
 ## Weightage to objectives : 
