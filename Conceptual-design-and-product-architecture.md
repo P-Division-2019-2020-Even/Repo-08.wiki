@@ -13,16 +13,17 @@
 
 ## Function Tree : 
 
-![Function tree](https://user-images.githubusercontent.com/59957940/73901762-bf120400-48b9-11ea-9e73-7978d1c44732.PNG)
+
 ***
 
 ## Functional Clustering : 
 
 
-![Cluster](https://user-images.githubusercontent.com/59957940/73901878-0ef0cb00-48ba-11ea-8cb5-8c78618e0162.PNG)
+
 ***
 ## Sub Systems Identified : 
-  1. Gripping unit
+  1. Holding unit
+
   2. Movement Unit
 
   3. Alerting Unit
