@@ -17,7 +17,7 @@
 
 ## Functional Clustering : 
 
-
+![Capture](https://user-images.githubusercontent.com/59957940/74081500-aa7a6b00-4a75-11ea-880c-ec5b80485045.PNG)
 
 ***
 ## Sub Systems Identified : 
