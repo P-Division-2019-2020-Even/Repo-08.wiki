@@ -12,8 +12,7 @@
 ***
 
 ## Function Tree : 
-
-
+![capture 2](https://user-images.githubusercontent.com/59957940/74081402-cb8e8c00-4a74-11ea-8cad-87fe38591130.PNG)
 ***
 
 ## Functional Clustering : 
