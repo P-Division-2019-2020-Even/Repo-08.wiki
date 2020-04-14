@@ -1,4 +1,4 @@
-## 4.1 Images of each subsystems : 
+## 4.1.1 Images of each subsystems : 
 ## Subsystem I :  Holding system
 
 
@@ -8,6 +8,10 @@
 ![part 2](https://user-images.githubusercontent.com/59957940/79255384-d5cd6c00-7ea3-11ea-9f88-9ae1eed8b728.png)
 
 ### Striker : 
+
+![part 1](https://user-images.githubusercontent.com/59957940/79255358-c8b07d00-7ea3-11ea-85d5-6837d4458a8b.png)
+
+## 4.1.2 Image of entire assembled system : 
 
 
 
