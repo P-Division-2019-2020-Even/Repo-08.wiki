@@ -96,4 +96,5 @@
 
 ## Selected Design : 
 
+### By above scores and the advantages we have chosen the following concept  
 ![WhatsApp Image 2020-04-13 at 9 49 29 PM](https://user-images.githubusercontent.com/59957940/79194273-e94be900-7e49-11ea-96ce-1e8dfd79100a.jpeg)
