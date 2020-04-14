@@ -5,14 +5,94 @@
 ## 4.2 Circuit diagram : 
 
 
+
 ## 4.3 Flowchart : 
 
 ![Flow chart](https://user-images.githubusercontent.com/59957940/79197355-34b4c600-7e4f-11ea-83b8-b550ed86db67.jpg)
 
+
 ## 4.4 Bill Of Materials : 
 
+![hgsfdt](https://user-images.githubusercontent.com/59957940/79199331-798e2c00-7e52-11ea-9da0-66d06de0ba50.PNG)
 
-## 4.5 Motor sizing and Batter sizing :
+
+## 4.5 Motor sizing and Battery sizing :
+## Wheel (vertical)
+
+Torque = F*r
+
+Torque=F*D\2
+
+
+Torque=m*g*D\2
+
+Torque=4*9.8*3.5*10^-2
+
+Torque=1.37Nm
+
+RPM=100
+
+## Plate(horizontal)
+
+Torque=F*r
+
+Torque=MU*W*D\2
+
+Torque=0.4*0.9*4
+
+Torque=1.44 Kg cm
+
+RPM=100
+
+## Striker(horizontal)
+
+Torque=F*r
+
+Torque=MU*W*D\2
+
+Torque=0.4*0.48*4\2
+
+Torque=0.384KgCm                                                                                                                              
+
+RPM = 300
+
+
+# POWER
+## Wheel(vertical)
+
+P=2*pi*N*T\60
+
+P=2*3.14*100*1.37\60
+
+P=860.36\60
+
+P=14.3393 V
+
+P= 14 V
+
+## Plate(horizontal)
+
+P=2*pi*N*T\60
+
+P=2*3.14*100*1.44\60
+
+P=904.32\60
+
+P=15.0720 V
+
+P=15 V
+
+## Striker (horizontal)
+
+P=2*pi*N*T\60
+
+P=2*3.14*300*0.384\60
+
+P=723.4560\60
+
+P=12.0576 V
+
+P=12 V
 
 ## 4.6 Attachments of 3-D model parts and zip folder : 
 
