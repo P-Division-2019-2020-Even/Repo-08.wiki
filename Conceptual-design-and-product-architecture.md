@@ -12,14 +12,15 @@
 ***
 
 ## Function Tree : 
-![capture 2](https://user-images.githubusercontent.com/59957940/74081402-cb8e8c00-4a74-11ea-8cad-87fe38591130.PNG)
+![new](https://user-images.githubusercontent.com/59957940/79194882-fae1c080-7e4a-11ea-8a51-c18df8b32ecd.PNG)
+
 ***
 
 ## Functional Clustering : 
 
-![Capture](https://user-images.githubusercontent.com/59957940/74081500-aa7a6b00-4a75-11ea-880c-ec5b80485045.PNG)
 
 ***
+
 ## Sub Systems Identified : 
   1. Holding unit
 
