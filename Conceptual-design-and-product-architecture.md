@@ -48,11 +48,11 @@
 
 ## **CONCEPT 3**
 
-![IMG-20200206-WA0003](https://user-images.githubusercontent.com/59957940/73921568-9c014780-48ed-11ea-9f96-d5c3d262b897.jpg)
+
 
 ## **CONCEPT 4**
 
-![IMG-20200206-WA0002](https://user-images.githubusercontent.com/59957940/73921765-fc908480-48ed-11ea-8343-4105de2a2272.jpg)
+![pic]([IMG-20200206-WA0003](https://user-images.githubusercontent.com/59957940/73921568-9c014780-48ed-11ea-9f96-d5c3d262b897.jpg))
 
 ## Weightage to objectives : 
      
