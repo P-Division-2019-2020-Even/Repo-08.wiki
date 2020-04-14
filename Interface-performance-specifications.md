@@ -8,8 +8,33 @@
 
 4.Hitting the striker
 
+## 1.Movement of the carrom bot along the board : 
 |Movement of carrom bot|Movement of arm|Striker holder|Hitting the striker|
 |-|-|-|-|
-|Material interaction||--|--|
-|Data interaction||||
-|Spatial interaction||||
+|Material interaction|![image](https://user-images.githubusercontent.com/59957940/79252933-09a69280-7ea0-11ea-8655-3b1d162341a2.png)|-------|-------|
+|Data interaction|--------|-------|-------|
+|Spatial interaction|![image](https://user-images.githubusercontent.com/59957940/79252933-09a69280-7ea0-11ea-8655-3b1d162341a2.png)|![image](https://user-images.githubusercontent.com/59957940/79252933-09a69280-7ea0-11ea-8655-3b1d162341a2.png)|![image](https://user-images.githubusercontent.com/59957940/79252933-09a69280-7ea0-11ea-8655-3b1d162341a2.png)|
+
+
+## 2.Movement of the arm for angle : 
+|Movement of arm|Movement of carrom bot|Striker holder|Hitting the striker|
+|-|-|-|-|
+|Material interaction|![image](https://user-images.githubusercontent.com/59957940/79252933-09a69280-7ea0-11ea-8655-3b1d162341a2.png)|-------|-------|
+|Data interaction|-------|![image](https://user-images.githubusercontent.com/59957940/79252933-09a69280-7ea0-11ea-8655-3b1d162341a2.png)|-------|
+|Spatial interaction|![image](https://user-images.githubusercontent.com/59957940/79252933-09a69280-7ea0-11ea-8655-3b1d162341a2.png)|![image](https://user-images.githubusercontent.com/59957940/79252933-09a69280-7ea0-11ea-8655-3b1d162341a2.png)|![image](https://user-images.githubusercontent.com/59957940/79252933-09a69280-7ea0-11ea-8655-3b1d162341a2.png)|
+
+
+## 3.Striker holder : 
+|Striker holder|Movement of bot|Movement of arm|Hitting the striker|
+|-|-|-|-|
+|Material interaction|-------|-------|-------|
+|Data interaction|-------|![image](https://user-images.githubusercontent.com/59957940/79252933-09a69280-7ea0-11ea-8655-3b1d162341a2.png)|![image](https://user-images.githubusercontent.com/59957940/79252933-09a69280-7ea0-11ea-8655-3b1d162341a2.png)|
+|Spatial interaction|![image](https://user-images.githubusercontent.com/59957940/79252933-09a69280-7ea0-11ea-8655-3b1d162341a2.png)|![image](https://user-images.githubusercontent.com/59957940/79252933-09a69280-7ea0-11ea-8655-3b1d162341a2.png)|![image](https://user-images.githubusercontent.com/59957940/79252933-09a69280-7ea0-11ea-8655-3b1d162341a2.png)|
+
+
+## 4.Hitting the striker : 
+|Hitting the striker|Movement of bot|Movement of arm|Hitting the striker|
+|-|-|-|-|
+|Material interaction|-------|-------|-------|
+|Data interaction|-------|-------|![image](https://user-images.githubusercontent.com/59957940/79252933-09a69280-7ea0-11ea-8655-3b1d162341a2.png)|
+|Spatial interaction|![image](https://user-images.githubusercontent.com/59957940/79252933-09a69280-7ea0-11ea-8655-3b1d162341a2.png)|![image](https://user-images.githubusercontent.com/59957940/79252933-09a69280-7ea0-11ea-8655-3b1d162341a2.png)|![image](https://user-images.githubusercontent.com/59957940/79252933-09a69280-7ea0-11ea-8655-3b1d162341a2.png)|
