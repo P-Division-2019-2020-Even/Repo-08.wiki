@@ -17,7 +17,7 @@
 ***
 
 ## Functional Clustering : 
-
+![new2](https://user-images.githubusercontent.com/59957940/79194894-ffa67480-7e4a-11ea-8fd5-82cbb9787fd4.PNG)
 
 ***
 
@@ -26,9 +26,7 @@
 
   2. Movement Unit
 
-  3. Alerting Unit
-
-  4. Casing Unit
+  3. Casing Unit
 
 ***
 
