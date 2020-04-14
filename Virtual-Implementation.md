@@ -13,7 +13,7 @@
 
 ## 4.1.2 Image of entire assembled system : 
 
-
+![assembly 1](https://user-images.githubusercontent.com/59957940/79255802-850a4300-7ea4-11ea-8738-3b2dfb195d5c.png)
 
 ## 4.2 Circuit diagram : 
 
