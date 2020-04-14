@@ -5,8 +5,11 @@
 ## 4.2 Circuit diagram : 
 
 
+![circuit 2](https://user-images.githubusercontent.com/59957940/79200751-8d3a9200-7e54-11ea-92aa-bceffcb24f33.PNG)
+
 
 ## 4.3 Flowchart : 
+
 
 ![Flow chart](https://user-images.githubusercontent.com/59957940/79197355-34b4c600-7e4f-11ea-83b8-b550ed86db67.jpg)
 
