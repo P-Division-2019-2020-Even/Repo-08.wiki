@@ -7,6 +7,7 @@
 
 ## 4.3 Flowchart : 
 
+![Flow chart](https://user-images.githubusercontent.com/59957940/79197355-34b4c600-7e4f-11ea-83b8-b550ed86db67.jpg)
 
 ## 4.4 Bill Of Materials : 
 
