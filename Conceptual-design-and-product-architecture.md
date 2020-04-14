@@ -94,3 +94,7 @@
 ||Portability|+|The bot can only move in one direction.|
 ||User friendly|+|The bot can be used by any age group.|
 ||Accept user commands|+|It will run on the commands given by the user through any input source.|
+
+## Selected Design : 
+
+![WhatsApp Image 2020-04-13 at 9 49 29 PM](https://user-images.githubusercontent.com/59957940/79194273-e94be900-7e49-11ea-96ce-1e8dfd79100a.jpeg)
