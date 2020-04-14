@@ -3,7 +3,11 @@
 
 
 ## Subsystem II : Movement system 
+### Angle setter : 
 
+![part 2](https://user-images.githubusercontent.com/59957940/79255384-d5cd6c00-7ea3-11ea-9f88-9ae1eed8b728.png)
+
+### Striker : 
 
 
 
