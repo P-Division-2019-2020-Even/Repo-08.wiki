@@ -3,13 +3,12 @@
 
 ### Striker holder : 
 
-
+![part 10](https://user-images.githubusercontent.com/59957940/79345244-8001ce00-7f4e-11ea-960f-2dd962c76c69.jpg)
 
 ### Board holder :
 
 
 
- 
 ## Subsystem II : Movement system 
 ### Angle setter : 
 
