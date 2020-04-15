@@ -1,7 +1,15 @@
 ## 4.1.1 Images of each subsystems : 
 ## Subsystem I :  Holding system
 
+### Striker holder : 
 
+
+
+### Board holder :
+
+
+
+ 
 ## Subsystem II : Movement system 
 ### Angle setter : 
 
