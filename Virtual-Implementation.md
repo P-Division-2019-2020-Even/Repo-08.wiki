@@ -7,7 +7,7 @@
 
 ### Board holder :
 
-
+![part 9](https://user-images.githubusercontent.com/59957940/79345225-75dfcf80-7f4e-11ea-845a-a31d1498c32c.png)
 
 ## Subsystem II : Movement system 
 ### Angle setter : 
