@@ -119,5 +119,5 @@ P=12 V
 
 ## 4.6 Attachments of 3-D model parts and zip folder : 
 
-[Pictures.zip](https://github.com/P-Division-2019-2020-Even/Repo-08/files/4484716/Pictures.zip)  
+ 
 
