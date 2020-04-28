@@ -25,7 +25,7 @@
 ## 4.2 Circuit diagram : 
 
 
-![circuit 2](https://user-images.githubusercontent.com/59957940/79200751-8d3a9200-7e54-11ea-92aa-bceffcb24f33.PNG)
+![Fantastic Curcan-Habbi](https://user-images.githubusercontent.com/59957940/80445503-1a401980-8932-11ea-8076-12a45a02f81b.png)
 
 
 ## 4.3 Flowchart : 
