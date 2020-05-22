@@ -31,7 +31,7 @@
 ## 4.3 Flowchart : 
 
 
-
+![Capture](https://user-images.githubusercontent.com/59957940/82692750-e2509b80-9c7d-11ea-95df-7b0a66f375b4.PNG)
 
 
 ## 4.4 Bill Of Materials : 
@@ -73,7 +73,7 @@ Torque=F*r
 
 Torque= (M * U * W * D)/2
 
-Torque=(0.4 * 0.48 * 4)\2
+Torque=(0.4 * 0.48 * 4)/2
 
 Torque=0.384KgCm                                                                                                                              
 
